@@ -4,12 +4,21 @@ ramponlang works by redefining C++ symbols. When you write ramponlang, you just 
 
 GitHub doesn't have syntax coloring for ramponlang yet, I'm sorry.
 
-# Language specifications
+# The ramponlang Standard Librairy
 
 ## Data types
 * Integers : `relatif`
 * Unsigned integers : `naturel`
 * Strings : `bavardage`
+
+## Functions
+* Print something : `bavarder(bavardage format, ...)` (same usage as `printf`)
+
+# Language specifications
+
+## Funny details
+
+* Each statement should end with the keyword `chut` instead of a semicolon
 
 ## Main function
 
@@ -29,4 +38,18 @@ Functions are defined the same way than in C++ :
 
 ```
 returnType functionName([argType argName...]) {...}
+```
+
+To return a value, use the `vous avez` statement : 
+
+```
+relatif trois() {vous avez 3 chut}
+```
+
+If you don't want to return any value, use `zero` as a return type (and don't return anything).
+
+To call a function, use the `interroger (function) avec ([params...]` statement : 
+
+```
+interroger (trois) avec () chut
 ```

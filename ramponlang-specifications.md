@@ -27,7 +27,7 @@ Comments in ramponlang are using the same syntax as C++ comments.
 
 ## C / C++ interoperability
 
-C and C++ blocks can be called directly from ramponlang code by using the `vacances` keyword : 
+C and C++ blocks can be used directly from ramponlang code by using the `vacances` keyword : 
 
 ```
 vacances "C" {...}

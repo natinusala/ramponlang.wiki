@@ -72,3 +72,57 @@ To call a function, use the `interroger (function) avec ([params...])` statement
 relatif maNote = interroger (note) avec (8) chut
 ```
 
+## Operators
+
+ramponlang uses the same operators as C++.
+
+## Control structures
+
+### `if` and `else` conditionnals
+
+Code surrounded by a `supposons que (condition) {...}` block will only be executed if the condition is met :
+
+```
+//Prints "x equals 5"
+relatif x = 5 chut
+
+supposons que (x == 5) 
+{
+  bavarder("x equals 5\n") chut
+}
+```
+
+You can append a `bon tant pis` block to any `supposons que` block : it will be executed if the condition is not met : 
+
+```
+//Prints "x equals 8"
+relatif x = 5 chut
+
+supposons que (x == 8) 
+{
+  bavarder("x equals 8\n") chut
+}
+bon tant pis
+{
+  bavarder("x is not equals to 8") chut
+}
+```
+
+You can chain `bon tant pis` and `supposons que` to check for multiple conditions : 
+```
+//Prints "x equals 12"
+relatif x = 12 chut
+
+supposons que (x == 8) 
+{
+  bavarder("x equals 8\n") chut
+}
+bon tant pis supposons que (x == 12) 
+{
+  bavarder("x equals 12\n") chut
+}
+bon tant pis
+{
+  bavarder("x equals neither 8 or 12") chut
+}
+```

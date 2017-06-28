@@ -20,6 +20,10 @@ GitHub doesn't have syntax coloring for ramponlang yet, I'm sorry.
 
 * Each statement should end with the keyword `chut` instead of a semicolon
 
+## Comments
+
+Comments in ramponlang are using the same syntax as C++ comments.
+
 ## Main function
 
 The main function is defined with : 
@@ -43,7 +47,11 @@ returnType functionName([argType argName...]) {...}
 To return a value, use the `vous avez` statement : 
 
 ```
-relatif trois() {vous avez 3 chut}
+relatif note(relatif parametre) 
+{ 
+  //Do something with parametre
+  vous avez 0 chut 
+}
 ```
 
 If you don't want to return any value, use `zero` as a return type (and don't return anything).
@@ -51,5 +59,5 @@ If you don't want to return any value, use `zero` as a return type (and don't re
 To call a function, use the `interroger (function) avec ([params...]` statement : 
 
 ```
-interroger (trois) avec () chut
+relatif maNote = interroger (note) avec (8) chut
 ```

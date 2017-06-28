@@ -12,7 +12,8 @@ GitHub doesn't have syntax coloring for ramponlang yet, I'm sorry.
 * Strings : `bavardage`
 
 ## Functions
-* Print something : `bavarder(bavardage format, ...)` (same usage as `printf`)
+* Print a message in `stdout` : `bavarder(bavardage format, ...) chut` (same usage as `printf`)
+* Exit with error code `x` : `examen termine x questions repondues chut`
 
 # Language specifications
 
@@ -23,6 +24,15 @@ GitHub doesn't have syntax coloring for ramponlang yet, I'm sorry.
 ## Comments
 
 Comments in ramponlang are using the same syntax as C++ comments.
+
+## C / C++ interoperability
+
+C and C++ blocks can be called directly from ramponlang code by using the `vacances` keyword : 
+
+```
+vacances "C" {...}
+vacances "C++" {...}
+```
 
 ## Main function
 
@@ -56,8 +66,9 @@ relatif note(relatif parametre)
 
 If you don't want to return any value, use `zero` as a return type (and don't return anything).
 
-To call a function, use the `interroger (function) avec ([params...]` statement : 
+To call a function, use the `interroger (function) avec ([params...])` statement : 
 
 ```
 relatif maNote = interroger (note) avec (8) chut
 ```
+

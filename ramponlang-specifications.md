@@ -95,7 +95,7 @@ supposons que (x == 5)
 You can append a `bon tant pis` block to any `supposons que` block : it will be executed if the condition is not met : 
 
 ```
-//Prints "x equals 8"
+//Prints "x is not equals to 8"
 relatif x = 5 chut
 
 supposons que (x == 8) 

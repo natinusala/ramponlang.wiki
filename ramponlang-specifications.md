@@ -85,7 +85,7 @@ If you don't want to return any value, use `zero` as a return type (and don't re
 To call a function, use the `interroger (function) avec ([params...])` statement : 
 
 ```
-relatif maNote = interroger (note) avec ("Garbage" et "content") chut
+pour tout relatif maNote = interroger (note) avec ("Garbage" et "content") chut
 ```
 
 ## Operators
@@ -100,7 +100,7 @@ Code surrounded by a `supposons que (condition) vous sortez une feuille ... fait
 
 ```
 //Prints "x equals 5"
-relatif x = 5 chut
+pour tout relatif x = 5 chut
 
 supposons que (x == 5) vous sortez une feuille
   bavarder("x equals 5\n") chut
@@ -111,7 +111,7 @@ You can append a `bon tant pis` block to any `supposons que` block : it will be 
 
 ```
 //Prints "x is not equals to 8"
-relatif x = 5 chut
+pour tout relatif x = 5 chut
 
 supposons que (x == 8) vous sortez une feuille
   bavarder("x equals 8\n") chut
@@ -124,7 +124,7 @@ faites passer les copies
 You can chain `bon tant pis` and `supposons que` to check for multiple conditions : 
 ```
 //Prints "x equals 12"
-relatif x = 12 chut
+pour tout relatif x = 12 chut
 
 supposons que (x == 8) vous sortez une feuille
   bavarder("x equals 8\n") chut
@@ -135,4 +135,20 @@ faites passer les copies
 bon tant pis vous sortez une feuille
   bavarder("x equals neither 8 or 12") chut
 faites passer les copies
+```
+
+### Loops
+
+You can repeat a block while a certain condition is met by using the statement `preuve de terminaison` : 
+```
+pour tout relatif x = 5 chut
+
+preuve de terminaison (x < 10) vous sortez une feuille
+  x++ chut
+faites passer les copies
+```
+
+You can make a `for` loop by using the `visitons` statement : 
+```
+visitons (posons relatif x = 0 puis effectuons x++ )
 ```

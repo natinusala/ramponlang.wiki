@@ -78,9 +78,9 @@ ramponlang uses the same operators as C++.
 
 ## Control structures
 
-### `if` and `else` conditionnals
+### Conditionnals
 
-Code surrounded by a `supposons que (condition) {...}` block will only be executed if the condition is met :
+Code surrounded by a `supposons que (condition) {...}` block will only be executed if the condition is met (equivalent to C++ `if`) :
 
 ```
 //Prints "x equals 5"
@@ -92,7 +92,7 @@ supposons que (x == 5)
 }
 ```
 
-You can append a `bon tant pis` block to any `supposons que` block : it will be executed if the condition is not met : 
+You can append a `bon tant pis` block to any `supposons que` block : it will be executed if the condition is not met (equivalent to C++ `else`) : 
 
 ```
 //Prints "x is not equals to 8"

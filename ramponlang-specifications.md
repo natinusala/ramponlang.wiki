@@ -48,7 +48,7 @@ vacances "C++" vous sortez une feuille ... faites passer les copies
 Variables are declared by using the `pour tout` statement, followed by the type and the name : 
 
 ```
-pour tout relatif x = 8chut
+pour tout relatif x = 8 chut
 ```
 
 ## Main function

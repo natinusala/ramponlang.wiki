@@ -43,6 +43,14 @@ vacances "C" vous sortez une feuille ... faites passer les copies
 vacances "C++" vous sortez une feuille ... faites passer les copies
 ```
 
+## Variables declaration
+
+Variables are declared by using the `pour tout` statement, followed by the type and the name : 
+
+```
+pour tout relatif x = 8chut
+```
+
 ## Main function
 
 The main function is defined by the `se lever lundi pour huit heures` code block : 
@@ -57,17 +65,17 @@ Arguments parameters are implicitly passed to the function :
 
 ## Function definition and execution
 
-Functions are defined the same way than in C++ : 
+Functions are (almost) defined the same way than in C++ : 
 
 ```
-returnType functionName([argType argName...]) vous sortez une feuille ... faites passer les copies
+definissons returnType functionName([posons arg1Type arg1Name et arg1Type arg1Name...]) vous sortez une feuille ... faites passer les copies
 ```
 
 To return a value, use the `vous avez` statement : 
 
 ```
-relatif note(relatif x) vous sortez une feuille 
-  //Do something with x
+definissons relatif note(posons bavardage title et bavardage content) vous sortez une feuille 
+  //Do something with title and content
   vous avez 0 chut 
 faites passer les copies
 ```
@@ -77,7 +85,7 @@ If you don't want to return any value, use `zero` as a return type (and don't re
 To call a function, use the `interroger (function) avec ([params...])` statement : 
 
 ```
-relatif maNote = interroger (note) avec (8) chut
+relatif maNote = interroger (note) avec ("Garbage" et "content") chut
 ```
 
 ## Operators

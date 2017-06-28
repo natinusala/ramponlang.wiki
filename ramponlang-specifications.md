@@ -17,29 +17,38 @@ GitHub doesn't have syntax coloring for ramponlang yet, I'm sorry.
 
 # Language specifications
 
-## Funny details
+## Statements
 
-* Each statement should end with the keyword `chut` instead of a semicolon
+Each statement should end with the keyword `chut` instead of a semicolon.
 
 ## Comments
 
 Comments in ramponlang are using the same syntax as C++ comments.
 
+## Code blocks
+
+In C++, blocks of code are surrounded by brackets. In ramponlang, they are surrounded by the statements `vous sortez une feuille` and `faites passer les copies` : 
+
+```
+vous sortez une feuille
+  //Some code
+faites passer les copies
+```
 ## C / C++ interoperability
 
 C and C++ blocks can be used directly from ramponlang code by using the `vacances` keyword : 
 
 ```
-vacances "C" {...}
-vacances "C++" {...}
+vacances "C" vous sortez une feuille ... faites passer les copies
+vacances "C++" vous sortez une feuille ... faites passer les copies
 ```
 
 ## Main function
 
-The main function is defined with : 
+The main function is defined by the `se lever lundi pour huit heures` code block : 
 
 ```
-se lever lundi pour huit heures {...}
+se lever lundi pour huit heures vous sortez une feuille ... faites passer les copies
 ```
 
 Arguments parameters are implicitly passed to the function : 
@@ -51,17 +60,16 @@ Arguments parameters are implicitly passed to the function :
 Functions are defined the same way than in C++ : 
 
 ```
-returnType functionName([argType argName...]) {...}
+returnType functionName([argType argName...]) vous sortez une feuille ... faites passer les copies
 ```
 
 To return a value, use the `vous avez` statement : 
 
 ```
-relatif note(relatif parametre) 
-{ 
-  //Do something with parametre
+relatif note(relatif x) vous sortez une feuille 
+  //Do something with x
   vous avez 0 chut 
-}
+faites passer les copies
 ```
 
 If you don't want to return any value, use `zero` as a return type (and don't return anything).
@@ -80,16 +88,15 @@ ramponlang uses the same operators as C++.
 
 ### Conditionnals
 
-Code surrounded by a `supposons que (condition) {...}` block will only be executed if the condition is met (equivalent to C++ `if`) :
+Code surrounded by a `supposons que (condition) vous sortez une feuille ... faites passer les copies` block will only be executed if the condition is met (equivalent to C++ `if`) :
 
 ```
 //Prints "x equals 5"
 relatif x = 5 chut
 
-supposons que (x == 5) 
-{
+supposons que (x == 5) vous sortez une feuille
   bavarder("x equals 5\n") chut
-}
+faites passer les copies
 ```
 
 You can append a `bon tant pis` block to any `supposons que` block : it will be executed if the condition is not met (equivalent to C++ `else`) : 
@@ -98,14 +105,12 @@ You can append a `bon tant pis` block to any `supposons que` block : it will be 
 //Prints "x is not equals to 8"
 relatif x = 5 chut
 
-supposons que (x == 8) 
-{
+supposons que (x == 8) vous sortez une feuille
   bavarder("x equals 8\n") chut
-}
-bon tant pis
-{
+faites passer les copies
+bon tant pis vous sortez une feuille
   bavarder("x is not equals to 8") chut
-}
+faites passer les copies
 ```
 
 You can chain `bon tant pis` and `supposons que` to check for multiple conditions : 
@@ -113,16 +118,13 @@ You can chain `bon tant pis` and `supposons que` to check for multiple condition
 //Prints "x equals 12"
 relatif x = 12 chut
 
-supposons que (x == 8) 
-{
+supposons que (x == 8) vous sortez une feuille
   bavarder("x equals 8\n") chut
-}
-bon tant pis supposons que (x == 12) 
-{
+faites passer les copies
+bon tant pis supposons que (x == 12) vous sortez une feuille
   bavarder("x equals 12\n") chut
-}
-bon tant pis
-{
+faites passer les copies
+bon tant pis vous sortez une feuille
   bavarder("x equals neither 8 or 12") chut
-}
+faites passer les copies
 ```

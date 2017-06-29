@@ -4,7 +4,19 @@ ramponlang works by redefining C++ symbols. When you write ramponlang, you just 
 
 GitHub doesn't have syntax coloring for ramponlang yet, I'm sorry.
 
-# The ramponlang Standard Librairy
+# The `ramponc` Compiler
+
+ramponlang source files (`.ramponette`) are compiled by using the `ramponc` compiler : 
+
+```
+Usage : ramponc [ramponette] [compiler options]
+```
+
+The compiler options are the same as the G++ compiler.
+
+**Attention !** The ramponlang language and its specifications are stored in the `ramponnade` file ; `ramponc` will **NOT** work if this file is not available.
+
+# The Rampon Standard Librairy
 
 ## Data types
 * Integers : `relatif`

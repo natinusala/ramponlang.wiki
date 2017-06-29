@@ -12,7 +12,7 @@ ramponlang source files (`.ramponette`) are compiled by using the `ramponc` comp
 Usage : ramponc [ramponette] [compiler options]
 ```
 
-The compiler options are the same as the `g++` compiler.
+The compiler options are the same as the `g++` compiler. Don't use the `-x` option as it will not work with ramponlang source code.
 
 **Attention !** The ramponlang language and its specifications are stored in the `ramponnade` file ; `ramponc` will **NOT** work if this file is not available.
 

@@ -16,7 +16,7 @@ The compiler options are the same as the `g++` compiler. Don't use the `-x` opti
 
 **Attention !** The ramponlang language and its specifications are stored in the `ramponnade` file ; `ramponc` will **NOT** work if this file is not available.
 
-# The Rampon Standard Librairy
+# The Rampon Standard Library
 
 ## Data types
 * Integers : `relatif`

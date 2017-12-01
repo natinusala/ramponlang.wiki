@@ -24,6 +24,7 @@ The compiler options are the same as the `g++` compiler. Don't use the `-x` opti
 * Strings : `bavardage`
 * Booleans : `note` (`zero` or `un`)
 * Doubles : `reel` 
+* Characters : `lettre`
 
 ## Functions
 * Print a message in `stdout` : `bavarder(bavardage format, ...) chut` (same usage as `printf`)

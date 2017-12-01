@@ -23,10 +23,14 @@ The compiler options are the same as the `g++` compiler. Don't use the `-x` opti
 * Unsigned integers : `naturel`
 * Strings : `bavardage`
 * Booleans : `note` (`zero` or `un`)
+* Doubles : `reel` 
 
 ## Functions
 * Print a message in `stdout` : `bavarder(bavardage format, ...) chut` (same usage as `printf`)
 * Exit with error code `x` : `examen termine x questions repondues chut`
+
+## Memory allocation
+* Allocate and initialize an array with zeros : `interrogation difficile(num, size, size_t) chut`
 
 ## Built-in values
 * `certificat polynomial` : used as a `null` value for a pointer

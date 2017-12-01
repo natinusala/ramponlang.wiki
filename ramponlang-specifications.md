@@ -22,10 +22,14 @@ The compiler options are the same as the `g++` compiler. Don't use the `-x` opti
 * Integers : `relatif`
 * Unsigned integers : `naturel`
 * Strings : `bavardage`
+* Booleans : `note` (`zero` or `un`)
 
 ## Functions
 * Print a message in `stdout` : `bavarder(bavardage format, ...) chut` (same usage as `printf`)
 * Exit with error code `x` : `examen termine x questions repondues chut`
+
+## Built-in values
+* `certificat polynomial` : used as a `null` value for a pointer
 
 # Language specifications
 
@@ -92,7 +96,7 @@ definissons relatif note(posons bavardage title et bavardage content) vous sorte
 faites passer les copies
 ```
 
-If you don't want to return any value, use `zero` as a return type (and don't return anything).
+If you don't want to return any value, use `copie vide` as a return type (and don't return anything).
 
 To call a function, use the `interroger (function) avec ([params...])` statement : 
 

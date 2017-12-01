@@ -76,8 +76,8 @@ se lever lundi pour huit heures vous sortez une feuille ... faites passer les co
 ```
 
 Arguments parameters are implicitly passed to the function : 
-* `relatif argc` : arguments count, including the executable name
-* `bavardage* argv` arguments values, including the executable name
+* `relatif competences` : arguments count, including the executable name
+* `bavardage* prerequis` arguments values, including the executable name
 
 ## Function definition and execution
 

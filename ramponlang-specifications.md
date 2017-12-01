@@ -85,13 +85,13 @@ Arguments parameters are implicitly passed to the function :
 Functions are (almost) defined the same way than in C++ : 
 
 ```
-definissons returnType functionName([posons arg1Type arg1Name et arg1Type arg1Name...]) vous sortez une feuille ... faites passer les copies
+definissons returnType functionName([pour tout arg1Type arg1Name et arg1Type arg1Name...]) vous sortez une feuille ... faites passer les copies
 ```
 
 To return a value, use the `vous avez` statement : 
 
 ```
-definissons relatif note(posons bavardage title et bavardage content) vous sortez une feuille 
+definissons relatif note(pour tout bavardage title et bavardage content) vous sortez une feuille 
   //Do something with title and content
   vous avez 0 chut 
 faites passer les copies

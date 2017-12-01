@@ -28,9 +28,10 @@ The compiler options are the same as the `g++` compiler. Don't use the `-x` opti
 ## Functions
 * Print a message in `stdout` : `bavarder(bavardage format, ...) chut` (same usage as `printf`)
 * Exit with error code `x` : `examen termine x questions repondues chut`
+* Get the size of a variable : `taille (n) chut`
 
 ## Memory allocation
-* Allocate and initialize an array with zeros : `interrogation difficile(num, size, size_t) chut`
+* Allocate and initialize an array with zeros : `interrogation difficile (num, size, size_t) chut`
 * Free a previously allocated pointer : `appeler (liberer) sur (ptr) chut`
 
 ## Built-in values

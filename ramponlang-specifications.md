@@ -61,10 +61,11 @@ vacances "C++" vous sortez une feuille ... faites passer les copies
 
 ## Variables declaration
 
-Variables are declared by using the `pour tout` statement, followed by the type and the name : 
+Variables are declared by using the `pour tout` (if the variable is not initialized directly) or `posons` (if the variable is initialized directly) statements, followed by the type and the name : 
 
 ```
-pour tout relatif x = 8 chut
+pour tout relatif x chut
+posons relatif y = 8 chut
 ```
 
 ## Main function

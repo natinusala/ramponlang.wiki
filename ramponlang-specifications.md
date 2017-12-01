@@ -34,7 +34,7 @@ The compiler options are the same as the `g++` compiler. Don't use the `-x` opti
 * Free a previously allocated pointer : `appeler (liberer) sur (ptr) chut`
 
 ## Built-in values
-* `certificat polynomial` : used as a `null` value for a pointer
+* `certificat polynomial` : used as a `NULL` value for a pointer
 
 # Language specifications
 

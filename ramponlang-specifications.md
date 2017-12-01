@@ -174,5 +174,5 @@ faites passer les copies
 
 You can make a `for` loop by using the `visitons` statement : 
 ```
-visitons (trappe relatif x = 0 en refermant quand x < 5 et en effectuant x++ pour chaque visite) vous sortez une feuille ... faites passer les copies
+visitons (trappe relatif x = 0 en refermant quand x < 5 en effectuant x++ pour chaque visite) vous sortez une feuille ... faites passer les copies
 ```
